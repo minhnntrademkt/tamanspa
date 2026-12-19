@@ -50,13 +50,13 @@
   --font-display: 'Lora', Georgia, 'Times New Roman', serif;
   --font-sans: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
 
-  --text-xs: 0.78125rem;
-  --text-sm: 0.875rem;
-  --text-base: 0.9375rem;
-  --text-lg: 0.9375rem;
-  --text-h3: 1.05rem;
-  --text-h2: 1.4rem;
-  --text-h1: 1.7rem;
+  --text-xs: 0.75rem;
+  --text-sm: 0.84375rem;
+  --text-base: 0.875rem;
+  --text-lg: 0.875rem;
+  --text-h3: 1rem;
+  --text-h2: 1.3rem;
+  --text-h1: 1.55rem;
 
   /* Layer 3: Layout & Component Metrics */
   --container-max: 1200px;

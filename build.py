@@ -284,11 +284,15 @@ def render_services(services: dict[str, Any]) -> str:
     panels_html = []
     for idx, cat in enumerate(cats):
         active = idx == 0
+        count = len(cat["items"])
         tabs_html.append(
             f'<button type="button" role="tab" class="service-tab" '
             f'id="tab-{esc(cat["id"])}" aria-controls="panel-{esc(cat["id"])}" '
             f'aria-selected="{"true" if active else "false"}" tabindex="{"0" if active else "-1"}" '
-            f'data-service-tab="{esc(cat["id"])}">{esc(cat["tab_label"])}</button>'
+            f'data-service-tab="{esc(cat["id"])}">'
+            f'<span class="service-tab__label">{esc(cat["tab_label"])}</span>'
+            f'<span class="service-tab__count" aria-label="{count} dịch vụ">{count}</span>'
+            f'</button>'
         )
         cards = []
         for item in cat["items"]:

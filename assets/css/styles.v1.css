@@ -116,16 +116,19 @@ button {
 .section-heading {
   font-family: var(--font-display);
   font-size: var(--text-h2);
-  line-height: 1.22;
+  line-height: 1.24;
   font-weight: 600;
   letter-spacing: -0.015em;
   color: var(--brand-denim);
+  text-wrap: balance;
   margin: 0;
 }
 .section-heading em {
+  display: block;
   font-style: italic;
   font-weight: 500;
   color: var(--brand-orange-text);
+  margin-top: 0.15em;
 }
 
 .section-lead {
@@ -811,35 +814,54 @@ button {
 }
 
 .services-tablist {
-  display: flex;
-  flex-wrap: nowrap;
-  gap: 0.625rem;
-  overflow-x: auto;
-  padding-bottom: 0.5rem;
-  margin-bottom: 2rem;
-  scrollbar-width: thin;
-  -webkit-overflow-scrolling: touch;
-}
-@media (min-width: 900px) {
-  .services-tablist {
-    flex-wrap: wrap;
-    overflow-x: visible;
-    justify-content: center;
-  }
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.5rem;
+  background: var(--brand-pure-soft);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 0.5rem;
+  margin-bottom: 1.5rem;
 }
 
 .service-tab {
-  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.45rem;
   min-height: 44px;
-  padding: 0.65rem 1.25rem;
-  border-radius: var(--radius-pill);
+  padding: 0.55rem 0.75rem;
+  border-radius: 12px;
   border: 1.5px solid var(--border-strong);
   background: var(--bg-surface);
   color: var(--brand-denim);
-  font-size: var(--text-sm);
-  font-weight: 500;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  line-height: 1.25;
+  text-align: left;
   transition: all var(--dur-fast) var(--ease-calm);
-  white-space: nowrap;
+}
+.service-tab:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+  justify-content: center;
+  gap: 0.6rem;
+}
+.service-tab__label {
+  min-width: 0;
+}
+.service-tab__count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 6px;
+  border-radius: var(--radius-pill);
+  background: var(--brand-turquoise-soft);
+  color: var(--brand-turquoise);
+  font-size: 0.71875rem;
+  font-weight: 700;
+  flex-shrink: 0;
 }
 .service-tab:hover {
   border-color: var(--brand-turquoise);
@@ -850,6 +872,35 @@ button {
   color: var(--text-on-dark);
   border-color: var(--brand-denim);
   box-shadow: var(--shadow-soft);
+}
+.service-tab[aria-selected="true"] .service-tab__count {
+  background: var(--brand-orange);
+  color: var(--brand-denim);
+}
+
+@media (min-width: 900px) {
+  .services-tablist {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.625rem;
+    background: transparent;
+    border: 0;
+    padding: 0;
+    margin-bottom: 2rem;
+  }
+  .service-tab {
+    border-radius: var(--radius-pill);
+    padding: 0.6rem 1.15rem;
+    font-size: var(--text-sm);
+    font-weight: 500;
+    white-space: nowrap;
+    justify-content: center;
+    gap: 0.5rem;
+  }
+  .service-tab:last-child:nth-child(odd) {
+    grid-column: auto;
+  }
 }
 
 .service-panel {
@@ -1554,35 +1605,54 @@ textarea.form-control {
   .brand-slogan {
     font-size: 0.625rem;
   }
+  .btn {
+    min-height: 44px;
+    padding: 0.65rem 1.25rem;
+    font-size: 0.84375rem;
+  }
   .hero-lead {
     font-size: var(--text-base);
-    line-height: 1.65;
-  }
-  .section-lead {
     line-height: 1.62;
   }
+  .section-lead {
+    line-height: 1.6;
+  }
   .hero-caption-title {
-    font-size: 0.9rem;
+    font-size: 0.875rem;
   }
   .commitment-title,
   .process-step-title {
-    font-size: 0.975rem;
+    font-size: 0.95rem;
   }
   .service-overview__title {
-    font-size: 1.25rem;
+    font-size: 1.1875rem;
   }
   .service-card__title {
-    font-size: 1.05rem;
+    font-size: 0.975rem;
   }
   .branch-name {
-    font-size: 1.125rem;
+    font-size: 1.0625rem;
   }
   .faq-trigger {
-    font-size: 0.9375rem;
-    padding: 1rem 1.1rem;
+    font-size: 0.875rem;
+    padding: 0.9rem 1rem;
+  }
+  .booking-card {
+    padding: 1.15rem;
+  }
+  .form-grid {
+    gap: 0.85rem;
+  }
+  .form-field label {
+    font-size: 0.75rem;
   }
   .form-control {
-    font-size: 1rem;
+    font-size: 0.875rem;
+    min-height: 44px;
+    padding: 0.55rem 0.85rem;
+  }
+  .booking-trust li {
+    font-size: 0.8125rem;
   }
 }
 
