@@ -1,0 +1,15 @@
+# Raw reference folders & non-production local files
+Logo Tâm An Spa/
+Thiết kế/
+.agents/
+CLAUDE.md
+INDEX.md
+RESUME.md
+docs/
+start_localhost.ps1
+__pycache__/
+*.pyc
+.env
+*.local.*
+.DS_Store
+Thumbs.db

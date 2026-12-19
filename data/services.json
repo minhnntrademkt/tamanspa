@@ -1,0 +1,262 @@
+{
+  "section": {
+    "eyebrow": "Danh mục dịch vụ",
+    "title": "Chăm sóc trọn vẹn",
+    "title_accent": "từ thân đến tâm",
+    "lead": "Lựa chọn nhóm dịch vụ bạn quan tâm để xem chi tiết lợi ích. Mọi liệu trình đều được tư vấn cá nhân hóa và báo rõ chi phí trước khi bắt đầu."
+  },
+  "categories": [
+    {
+      "id": "goi-dau-duong-sinh",
+      "tab_label": "Gội đầu dưỡng sinh",
+      "title": "Gội đầu dưỡng sinh",
+      "accent_italic": "Thảo mộc dịu êm",
+      "description": "Kết hợp hương thảo dược thiên nhiên ấm nóng cùng thao tác ấn huyệt đầu – cổ – vai – gáy nhịp nhàng, giúp giải tỏa căng thẳng và mang lại giấc ngủ sâu hơn.",
+      "image": "assets/images/service-goidau-v2.webp",
+      "image_width": 1000,
+      "image_height": 750,
+      "image_alt": "Khách hàng nhắm mắt thư giãn khi trải nghiệm gội đầu dưỡng sinh thảo dược và ấn huyệt tại Tâm An Spa",
+      "items": [
+        {
+          "id": "goi-dau-thao-duoc",
+          "name": "Gội đầu dưỡng sinh thảo dược",
+          "badge": "Thư giãn sâu",
+          "summary": "Làm sạch da đầu nhẹ nhàng bằng nước nấu thảo mộc tươi ấm, nuôi dưỡng mái tóc mềm mượt tự nhiên.",
+          "benefits": [
+            "Thông thoáng da đầu, giảm cảm giác nặng đầu",
+            "Hương thảo dược dễ chịu giúp thư giãn tinh thần",
+            "Phù hợp chăm sóc định kỳ sau ngày dài làm việc"
+          ]
+        },
+        {
+          "id": "goi-dau-bam-huyet",
+          "name": "Gội đầu dưỡng sinh bấm huyệt cổ vai gáy",
+          "badge": "Được yêu thích",
+          "summary": "Kết hợp gội thảo dược cùng kỹ thuật ấn huyệt chuyên sâu vùng đầu, thái dương, cổ và hai bên vai gáy.",
+          "benefits": [
+            "Hỗ trợ thả lỏng cơ vùng cổ vai gáy đang căng mỏi",
+            "Cải thiện cảm giác nhẹ nhàng, tỉnh táo sau buổi làm",
+            "Trải nghiệm riêng tư trong không gian yên tĩnh"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "massage-xong-hoi",
+      "tab_label": "Massage & Xông hơi",
+      "title": "Massage trị liệu &",
+      "accent_italic": "Xông hơi thảo dược",
+      "description": "Liệu pháp xoa bóp, day ấn chuẩn xác kết hợp hơi ấm thảo dược giúp cơ thể buông bỏ mệt mỏi, phục hồi năng lượng và cảm nhận sự nhẹ nhõm trọn vẹn.",
+      "image": "assets/images/service-massage-v2.webp",
+      "image_width": 1000,
+      "image_height": 750,
+      "image_alt": "Khách hàng thư giãn trong liệu trình massage trị liệu cổ vai gáy và đá nóng tại Tâm An Spa",
+      "items": [
+        {
+          "id": "massage-co-vai-gay",
+          "name": "Massage trị liệu cổ vai gáy",
+          "badge": "Trị liệu",
+          "summary": "Tập trung giải phóng áp lực tại vùng cổ, bả vai và lưng trên cho người thường xuyên ngồi máy tính hoặc lái xe.",
+          "benefits": [
+            "Giảm cảm giác ê mỏi, căng cứng cơ vai gáy",
+            "Điều chỉnh lực tay êm ái theo khả năng cảm nhận",
+            "Mang lại sự thoải mái, linh hoạt khi vận động"
+          ]
+        },
+        {
+          "id": "massage-body-tinh-dau",
+          "name": "Massage body thư giãn tinh dầu",
+          "badge": "Phục hồi",
+          "summary": "Kết hợp tinh dầu thiên nhiên ấm dịu và kỹ thuật vuốt sâu nhịp nhàng khắp cơ thể.",
+          "benefits": [
+            "Thả lỏng toàn thân, xua tan áp lực tinh thần",
+            "Hỗ trợ thư giãn sâu, dễ đi vào giấc ngủ ngon",
+            "Dưỡng ẩm mềm mại cho bề mặt làn da"
+          ]
+        },
+        {
+          "id": "xong-hoi-thao-duoc",
+          "name": "Xông hơi thảo dược thanh lọc cơ thể",
+          "badge": "Thanh lọc",
+          "summary": "Làn hơi ấm mang hương thảo mộc thiên nhiên giúp làm ấm cơ thể, mở lỗ chân lông và thư thái tâm trí.",
+          "benefits": [
+            "Mang lại cảm giác sảng khoái, nhẹ người tức thì",
+            "Hỗ trợ làm sạch bề mặt da trước khi massage",
+            "Thích hợp kết hợp cùng các gói dưỡng sinh"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cham-soc-da",
+      "tab_label": "Chăm sóc da",
+      "title": "Chăm sóc da",
+      "accent_italic": "Cơ bản & chuyên sâu",
+      "description": "Từ làm sạch dịu nhẹ đến phục hồi, nâng cơ và chăm sóc da mụn — mỗi liệu trình đều được lựa chọn cẩn thận dựa trên tình trạng da thực tế của bạn.",
+      "image": "assets/images/service-skincare-v2.webp",
+      "image_width": 1000,
+      "image_height": 750,
+      "image_alt": "Làn da căng bóng ẩm mịn rạng rỡ sau liệu trình chăm sóc da chuyên sâu tại Tâm An Spa",
+      "items": [
+        {
+          "id": "csd-chuyen-sau-12-buoc",
+          "name": "Chăm sóc da chuyên sâu 12 bước",
+          "badge": "Cân bằng – Tái tạo",
+          "summary": "Quy trình 12 bước bài bản giúp làm sạch sâu, thông thoáng lỗ chân lông và nuôi dưỡng làn da tươi sáng.",
+          "benefits": [
+            "Làm sạch sâu, thông thoáng lỗ chân lông",
+            "Cấp ẩm phục hồi, dưỡng da ẩm mịn đều màu",
+            "Cải thiện độ đàn hồi và vẻ rạng rỡ tự nhiên"
+          ]
+        },
+        {
+          "id": "csd-mun-10-buoc",
+          "name": "Chăm sóc da mụn 10 bước",
+          "badge": "Giảm mụn – Kiềm dầu",
+          "summary": "Thiết kế dịu nhẹ cho làn da dầu mụn, tập trung loại bỏ bã nhờn, làm dịu da và hạn chế nguy cơ tái phát.",
+          "benefits": [
+            "Làm sạch sâu, loại bỏ bã nhờn và cặn bẩn",
+            "Làm dịu vùng da mụn, hỗ trợ hạn chế tái phát",
+            "Kiểm soát dầu thừa, giữ da thông thoáng khỏe mịn"
+          ]
+        },
+        {
+          "id": "csd-cap-am-phuc-hoi",
+          "name": "Cấp ẩm – Phục hồi da",
+          "badge": "Cấp ẩm sâu",
+          "summary": "Bổ sung độ ẩm thiết yếu cho làn da khô ráp, thiếu sức sống hoặc sau những ngày tiếp xúc nắng gió.",
+          "benefits": [
+            "Cấp ẩm sâu, giữ làn da mềm mịn dễ chịu",
+            "Hỗ trợ phục hồi da, tăng cảm giác đàn hồi",
+            "Giúp da sáng mịn, đều màu và tươi tắn hơn"
+          ]
+        },
+        {
+          "id": "detox-da",
+          "name": "Detox da — Thanh lọc sâu",
+          "badge": "Thanh lọc",
+          "summary": "Loại bỏ tạp chất tích tụ trên bề mặt da, mang lại cảm giác nhẹ thoáng và mịn màng sau buổi chăm sóc.",
+          "benefits": [
+            "Làm sạch dịu nhẹ bề mặt da bị xỉn màu",
+            "Giúp làn da thông thoáng và dễ hấp thu dưỡng chất",
+            "Mang lại cảm giác mềm mịn, tươi mới"
+          ]
+        },
+        {
+          "id": "nang-co-tre-hoa",
+          "name": "Nâng cơ – Săn chắc – Trẻ hóa da & Cấy collagen",
+          "badge": "Chuyên sâu",
+          "summary": "Kết hợp kỹ thuật nâng cơ cùng dưỡng chất collagen giúp cải thiện độ săn chắc và nét tươi trẻ của làn da.",
+          "benefits": [
+            "Hỗ trợ nâng cơ, cải thiện độ săn chắc làn da",
+            "Tăng độ đàn hồi và độ căng bóng tự nhiên",
+            "Làn da mịn màng, tươi sáng hơn theo liệu trình"
+          ]
+        },
+        {
+          "id": "vi-kim-peel-da",
+          "name": "Vi kim / Phi kim / Peel da chuyên biệt",
+          "badge": "Tư vấn 1:1",
+          "summary": "Các liệu trình tái tạo chuyên biệt chỉ thực hiện sau khi thăm khám trực tiếp tình trạng nền da.",
+          "benefits": [
+            "Đánh giá kỹ tình trạng da trước khi chỉ định",
+            "Lựa chọn mức độ phù hợp, ưu tiên an toàn",
+            "Hướng dẫn chi tiết cách bảo vệ và phục hồi tại nhà"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "triet-long-diode",
+      "tab_label": "Triệt lông Diode",
+      "title": "Triệt lông",
+      "accent_italic": "Công nghệ Diode",
+      "description": "Giải pháp làm sạch vùng lông êm dịu, chuẩn vệ sinh, phù hợp cả làn da nhạy cảm — giúp bạn luôn thoáng nhẹ và tự tin trong mọi trang phục.",
+      "image": "assets/images/service-diode-v2.webp",
+      "image_width": 1000,
+      "image_height": 750,
+      "image_alt": "Khách hàng tự tin với làn da vùng cánh tay mịn sáng sau liệu trình triệt lông Công nghệ Diode tại Tâm An Spa",
+      "items": [
+        {
+          "id": "triet-long-nach",
+          "name": "Triệt lông nách Công nghệ Diode",
+          "badge": "Công nghệ Diode",
+          "summary": "Làm sạch vùng lông dưới cánh tay êm nhẹ, giúp bề mặt da mịn thoáng và tự tin diện trang phục sát nách.",
+          "benefits": [
+            "Sạch lông, mịn da và hạn chế lông mọc ngược",
+            "Hỗ trợ giảm thâm vùng dưới cánh tay",
+            "Cảm giác thoáng mịn, tự tin hơn mỗi ngày"
+          ]
+        },
+        {
+          "id": "triet-long-bikini",
+          "name": "Triệt lông Bikini riêng tư",
+          "badge": "Da nhạy cảm",
+          "summary": "Quy trình thực hiện kín đáo, tuân thủ nghiêm ngặt tiêu chuẩn vệ sinh cho vùng da nhạy cảm.",
+          "benefits": [
+            "Giảm lông rõ rệt theo từng buổi trong lộ trình",
+            "Êm dịu, an toàn với vùng da nhạy cảm",
+            "Giúp vùng da thoáng sạch và thoải mái hơn"
+          ]
+        },
+        {
+          "id": "triet-long-cac-vung",
+          "name": "Triệt lông các vùng khác",
+          "badge": "Linh hoạt",
+          "summary": "Tùy chọn vùng tay, chân, mặt, mép hoặc toàn thân theo đúng nhu cầu chăm sóc cá nhân.",
+          "benefits": [
+            "Tư vấn số buổi hợp lý theo đặc điểm sợi lông",
+            "Đầu máy được vệ sinh kỹ lưỡng trước mỗi lượt",
+            "Chăm sóc làm dịu da ngay sau khi thực hiện"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cham-soc-co-the",
+      "tab_label": "Chăm sóc cơ thể",
+      "title": "Chăm sóc cơ thể",
+      "accent_italic": "Sáng mịn & tự tin",
+      "description": "Những liệu trình chăm sóc chuyên biệt giúp làm mịn bề mặt da cơ thể, cải thiện vùng da xỉn màu và nâng niu vóc dáng nhẹ nhàng.",
+      "image": "assets/images/service-body-v2.webp",
+      "image_width": 1000,
+      "image_height": 750,
+      "image_alt": "Làn da vai và cơ thể mềm mịn rạng rỡ trong liệu trình chăm sóc cơ thể tại Tâm An Spa",
+      "items": [
+        {
+          "id": "tam-trang-collagen",
+          "name": "Tắm trắng collagen",
+          "badge": "Dưỡng sáng",
+          "summary": "Nuôi dưỡng làn da cơ thể mềm mượt, đều màu và rạng rỡ bằng dưỡng chất collagen lành tính.",
+          "benefits": [
+            "Cấp ẩm giúp bề mặt da mịn màng, mềm mại",
+            "Hỗ trợ cải thiện sắc da xỉn màu tự nhiên",
+            "Thư giãn thoải mái suốt quá trình ủ dưỡng"
+          ]
+        },
+        {
+          "id": "giam-beo-bung",
+          "name": "Giảm béo bụng thư giãn",
+          "badge": "Vóc dáng",
+          "summary": "Liệu trình chăm sóc kết hợp thao tác chuyên biệt giúp vùng eo gọn gàng hơn song song với lối sống lành mạnh.",
+          "benefits": [
+            "Tư vấn lộ trình thực tế phù hợp từng thể trạng",
+            "Kết hợp động tác nhẹ nhàng tạo sự dễ chịu",
+            "Đồng hành gợi ý thói quen chăm sóc tại nhà"
+          ]
+        },
+        {
+          "id": "khu-tham-nach",
+          "name": "Khử thâm vùng nách",
+          "badge": "Sáng mịn",
+          "summary": "Làm sạch tế bào chết nhẹ nhàng và hỗ trợ làm sáng, làm dịu vùng da dưới cánh tay bị thâm sạm.",
+          "benefits": [
+            "Cải thiện độ đều màu và mịn màng bề mặt da",
+            "Dịu nhẹ, phù hợp kết hợp sau triệt lông Diode",
+            "Tăng sự tự tin trong sinh hoạt và trang phục"
+          ]
+        }
+      ]
+    }
+  ]
+}

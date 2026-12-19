@@ -1,0 +1,40 @@
+{
+  "section": {
+    "eyebrow": "Câu hỏi thường gặp",
+    "title": "Giải đáp minh bạch",
+    "title_accent": "trước khi bạn ghé thăm",
+    "lead": "Nếu bạn có câu hỏi riêng về tình trạng da hoặc thể trạng, đừng ngần ngại gọi Hotline hoặc nhắn Zalo để được kỹ thuật viên tư vấn trực tiếp."
+  },
+  "items": [
+    {
+      "id": "faq-diode",
+      "question": "Triệt lông Công nghệ Diode có đau hay gây kích ứng da nhạy cảm không?",
+      "answer": "Công nghệ Diode được thiết kế dịu nhẹ, phù hợp với cả những vùng da nhạy cảm như nách và bikini. Trước khi thực hiện, kỹ thuật viên sẽ kiểm tra tình trạng da, điều chỉnh mức năng lượng êm ái và làm dịu da cẩn thận sau buổi chăm sóc."
+    },
+    {
+      "id": "faq-acne-skin",
+      "question": "Da đang nổi mụn hoặc nhạy cảm có nên chăm sóc da tại Tâm An Spa không?",
+      "answer": "Có, nhưng điều quan trọng là chọn đúng bước chăm sóc. Kỹ thuật viên sẽ thăm khám trực tiếp trước khi tư vấn liệu trình Chăm sóc da mụn 10 bước hoặc Cấp ẩm – Phục hồi dịu nhẹ; với các phương pháp chuyên biệt như vi kim/peel da, chúng tôi chỉ thực hiện khi nền da thực sự phù hợp."
+    },
+    {
+      "id": "faq-duration",
+      "question": "Một buổi gội đầu dưỡng sinh hoặc chăm sóc da thường mất bao lâu?",
+      "answer": "Thời lượng sẽ tùy vào liệu trình bạn chọn (cơ bản hay kết hợp massage/xông hơi chuyên sâu). Khi xác nhận lịch hẹn qua Hotline hoặc Zalo, Tâm An Spa luôn thông báo rõ thời gian dự kiến để bạn dễ sắp xếp công việc trong ngày."
+    },
+    {
+      "id": "faq-booking",
+      "question": "Tôi có cần đặt lịch trước khi đến Chi nhánh 1 hay Chi nhánh 2 không?",
+      "answer": "Bạn có thể ghé trực tiếp bất cứ lúc nào trong giờ mở cửa, tuy nhiên chúng tôi khuyến khích đặt lịch trước để giữ phòng riêng tư và không phải chờ đợi — đặc biệt vào khung giờ buổi tối hoặc cuối tuần."
+    },
+    {
+      "id": "faq-cost",
+      "question": "Tôi muốn biết chi tiết chi phí từng dịch vụ thì xem ở đâu?",
+      "answer": "Tâm An Spa đang hoàn thiện cập nhật bảng giá niêm yết trên website để đảm bảo chính xác nhất. Trong thời gian này, bạn chỉ cần chọn dịch vụ trong form đặt lịch hoặc nhắn Zalo 070 409 0351 — chúng tôi báo rõ chi phí và ưu đãi hiện hành trước khi thực hiện, cam kết không phát sinh ngoài thỏa thuận."
+    },
+    {
+      "id": "faq-privacy",
+      "question": "Spa có không gian riêng tư và mở cửa cuối tuần không?",
+      "answer": "Cả 2 chi nhánh tại 169 An Dương Vương và 223/23 Lê Tấn Bê (P. An Lạc, Q. Bình Tân) đều có khu vực chăm sóc riêng tư, kín đáo (đặc biệt cho dịch vụ triệt lông bikini và massage body) và phục vụ tất cả các ngày trong tuần từ 08:30 đến 20:30."
+    }
+  ]
+}

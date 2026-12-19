@@ -1,0 +1,73 @@
+/* Tâm An Spa — Design Tokens (v1)
+ * 3-layer architecture: Primitive -> Semantic -> Component
+ * Verified WCAG 2.1 AA/AAA (see docs/design-system/MASTER.md)
+ */
+
+:root {
+  /* Layer 1: Primitive Brand Palette (from Tam-An-Spa-Logo-Color.jpg) */
+  --brand-denim: #173B61;
+  --brand-denim-900: #102B48;
+  --brand-denim-800: #1E4A78;
+  --brand-turquoise: #17616E;
+  --brand-turquoise-soft: #E9F2F3;
+  --brand-grey-blue: #7697A0;
+  --brand-grey-blue-line: rgba(118, 151, 160, 0.28);
+  --brand-orange: #FD8916;
+  --brand-orange-hover: #E67608;
+  --brand-orange-soft: #FFF1E0;
+  --brand-orange-text: #A84F00;
+  --brand-pure: #FFEBD0;
+  --brand-pure-soft: #FFF6E8;
+  --brand-warm-white: #FFFDF9;
+  --brand-white: #FFFFFF;
+
+  /* Layer 2: Semantic Tokens */
+  --bg-page: var(--brand-warm-white);
+  --bg-section-alt: var(--brand-pure-soft);
+  --bg-section-warm: var(--brand-pure);
+  --bg-surface: var(--brand-white);
+  --bg-footer: var(--brand-denim);
+  --bg-header: rgba(255, 253, 249, 0.9);
+
+  --text-primary: var(--brand-denim);
+  --text-secondary: #425B6B;
+  --text-accent: var(--brand-turquoise);
+  --text-accent-warm: var(--brand-orange-text);
+  --text-on-dark: #FFFDF9;
+  --text-on-dark-muted: #D5E2EC;
+  --text-on-orange: var(--brand-denim);
+
+  --border-subtle: rgba(118, 151, 160, 0.26);
+  --border-strong: rgba(23, 59, 97, 0.16);
+  --border-accent: var(--brand-orange);
+
+  --focus-ring: 0 0 0 3px rgba(253, 137, 22, 0.42);
+  --shadow-soft: 0 10px 30px -12px rgba(23, 59, 97, 0.12), 0 2px 8px -2px rgba(23, 59, 97, 0.06);
+  --shadow-card: 0 14px 36px -18px rgba(23, 59, 97, 0.16), 0 2px 10px -4px rgba(23, 59, 97, 0.06);
+  --shadow-cta: 0 10px 24px -10px rgba(23, 59, 97, 0.28);
+
+  /* Typography */
+  --font-display: 'Lora', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  --text-xs: 0.8125rem;
+  --text-sm: 0.9375rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-h3: clamp(1.1875rem, 1.5vw, 1.375rem);
+  --text-h2: clamp(1.75rem, 3.2vw, 2.5rem);
+  --text-h1: clamp(2.15rem, 4.4vw, 3.45rem);
+
+  /* Layer 3: Layout & Component Metrics */
+  --container-max: 1200px;
+  --container-pad: clamp(1rem, 4vw, 2rem);
+  --header-h: 76px;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+  --space-section: clamp(3.75rem, 7vw, 6.25rem);
+  --ease-calm: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 180ms;
+  --dur-med: 280ms;
+}

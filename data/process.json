@@ -1,0 +1,38 @@
+{
+  "section": {
+    "eyebrow": "Quy trình trải nghiệm",
+    "title": "4 bước nhẹ nhàng",
+    "title_accent": "tại Tâm An Spa",
+    "lead": "Mỗi buổi ghé thăm đều bắt đầu bằng sự lắng nghe chân thành — rõ ràng trong từng bước chăm sóc để bạn hoàn toàn an tâm thư giãn."
+  },
+  "steps": [
+    {
+      "id": "step-01",
+      "number": "01",
+      "title": "Tiếp đón & Thăm khám",
+      "short_label": "Tiếp đón",
+      "description": "Thưởng trà thảo mộc ấm, lắng nghe nhu cầu và quan sát kỹ tình trạng làn da hoặc vùng cổ vai gáy của bạn."
+    },
+    {
+      "id": "step-02",
+      "number": "02",
+      "title": "Cá nhân hóa liệu trình",
+      "short_label": "Tư vấn 1:1",
+      "description": "Đề xuất đúng liệu trình phù hợp nhất, trao đổi minh bạch thời gian và chi phí trước khi bắt đầu thực hiện."
+    },
+    {
+      "id": "step-03",
+      "number": "03",
+      "title": "Trị liệu & Thư giãn sâu",
+      "short_label": "Trị liệu",
+      "description": "Thực hiện tỉ mỉ, nhẹ nhàng trong không gian riêng tư cùng thảo dược lành tính và công nghệ chuẩn xác."
+    },
+    {
+      "id": "step-04",
+      "number": "04",
+      "title": "Phục hồi & Đồng hành",
+      "short_label": "Chăm sóc",
+      "description": "Nghỉ ngơi thư thái sau buổi chăm sóc và nhận hướng dẫn chi tiết cách duy trì làn da, sức khỏe tại nhà."
+    }
+  ]
+}

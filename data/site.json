@@ -1,0 +1,164 @@
+{
+  "brand": {
+    "name": "Tâm An Spa",
+    "name_upper": "TÂM AN SPA",
+    "slogan": "Thân Khỏe - Tâm An",
+    "tagline": "Không gian dưỡng sinh trị liệu & chăm sóc da chuẩn mực tại Bình Tân",
+    "short_description": "Gội đầu dưỡng sinh, massage trị liệu, xông hơi thảo dược, chăm sóc da cơ bản & chuyên sâu, triệt lông Công nghệ Diode tại P. An Lạc, Q. Bình Tân, TP.HCM."
+  },
+  "assets": {
+    "version": "20261219_1126",
+    "css_tokens": "assets/css/tokens.v1.css",
+    "css_main": "assets/css/styles.v1.css",
+    "js_main": "assets/js/app.v1.js",
+    "logo_full": "assets/brand/logo-full.png",
+    "logo_orange": "assets/brand/logo-orange.png",
+    "logo_white": "assets/brand/logo-white.png",
+    "logo_denim": "assets/brand/logo-denim.png",
+    "logo_bg_denim": "assets/brand/logo-bg-denim.png",
+    "favicon": "assets/brand/favicon-32.png",
+    "apple_touch_icon": "assets/brand/apple-touch-icon.png",
+    "og_image": "assets/brand/og-tam-an-spa-20261219-v2.jpg"
+  },
+  "contact": {
+    "hotlines": [
+      {
+        "display": "070 409 0351",
+        "tel": "0704090351",
+        "primary": true
+      },
+      {
+        "display": "070 697 0618",
+        "tel": "0706970618",
+        "primary": false
+      }
+    ],
+    "zalo_url": "https://zalo.me/0704090351",
+    "zalo_display": "070 409 0351",
+    "hours": "08:30 – 20:30 (Tất cả các ngày trong tuần)",
+    "branches": [
+      {
+        "id": "cn1",
+        "code": "CN1",
+        "name": "Chi nhánh 1 — An Dương Vương",
+        "address": "169 An Dương Vương, P. An Lạc, Q. Bình Tân, TP.HCM",
+        "short_address": "169 An Dương Vương, P. An Lạc",
+        "map_url": "https://www.google.com/maps/search/?api=1&query=169+An+Duong+Vuong,+An+Lac,+Binh+Tan,+TP.HCM",
+        "phone_display": "070 409 0351",
+        "phone_tel": "0704090351"
+      },
+      {
+        "id": "cn2",
+        "code": "CN2",
+        "name": "Chi nhánh 2 — Lê Tấn Bê",
+        "address": "223/23 Lê Tấn Bê, P. An Lạc, Q. Bình Tân, TP.HCM",
+        "short_address": "223/23 Lê Tấn Bê, P. An Lạc",
+        "map_url": "https://www.google.com/maps/search/?api=1&query=223%2F23+Le+Tan+Be,+An+Lac,+Binh+Tan,+TP.HCM",
+        "phone_display": "070 697 0618",
+        "phone_tel": "0706970618"
+      }
+    ]
+  },
+  "hero": {
+    "eyebrow": "Dưỡng sinh trị liệu & chăm sóc da · Bình Tân, TP.HCM",
+    "headline_main": "Chạm vào sự bình yên —",
+    "headline_accent": "Nuôi dưỡng Thân Khỏe, Tâm An",
+    "lead": "Khoảng lặng êm ái giữa nhịp sống hối hả. Tâm An Spa đồng hành cùng bạn bằng gội đầu dưỡng sinh thảo dược, massage trị liệu, chăm sóc da chuyên sâu và triệt lông Công nghệ Diode dịu nhẹ tại 2 cơ sở P. An Lạc.",
+    "primary_cta": "Đặt lịch trải nghiệm",
+    "primary_cta_href": "#dat-lich",
+    "secondary_cta": "Khám phá dịch vụ",
+    "secondary_cta_href": "#dich-vu",
+    "image": "assets/images/hero-spa-v2.webp",
+    "image_width": 1000,
+    "image_height": 750,
+    "image_alt": "Khách hàng thư giãn thanh bình trong không gian dưỡng sinh ấm áp tại Tâm An Spa"
+  },
+  "commitments": [
+    {
+      "id": "space",
+      "icon": "lotus",
+      "title": "Không gian tĩnh lặng & riêng tư",
+      "description": "Ánh sáng dịu ấm, hương thảo mộc tự nhiên và phòng chăm sóc sạch sẽ giúp bạn thả lỏng hoàn toàn ngay khi bước vào."
+    },
+    {
+      "id": "personalized",
+      "icon": "sparkle",
+      "title": "Liệu trình cá nhân hóa",
+      "description": "Mỗi làn da và thể trạng đều được lắng nghe, thăm khám kỹ lưỡng để lựa chọn đúng phương pháp phù hợp nhất."
+    },
+    {
+      "id": "technology",
+      "icon": "shield",
+      "title": "Thảo dược lành tính & Diode hiện đại",
+      "description": "Kết hợp tinh túy thảo mộc thiên nhiên cùng Công nghệ Diode êm dịu, an toàn cho cả vùng da nhạy cảm."
+    },
+    {
+      "id": "branches",
+      "icon": "pin",
+      "title": "2 chi nhánh tại P. An Lạc",
+      "description": "Thuận tiện đặt lịch và di chuyển tại 169 An Dương Vương và 223/23 Lê Tấn Bê, Quận Bình Tân, TP.HCM."
+    }
+  ],
+  "pain_solutions": {
+    "eyebrow": "Lắng nghe cơ thể & làn da",
+    "title": "Khi cơ thể mệt mỏi hay làn da lên tiếng,",
+    "title_accent": "bạn cần một liệu trình đúng nghĩa",
+    "items": [
+      {
+        "id": "stress",
+        "icon": "waves",
+        "pain_label": "Vấn đề thường gặp",
+        "pain_title": "Căng thẳng cổ vai gáy, nặng đầu & khó ngủ",
+        "pain_desc": "Ngồi làm việc lâu, thức khuya khiến vùng vai gáy căng cứng, da đầu bí bách và tinh thần nhanh kiệt sức.",
+        "solution_label": "Giải pháp tại Tâm An Spa",
+        "solution_text": "Gội đầu dưỡng sinh thảo dược kết hợp massage trị liệu khai thông huyệt đạo & xông hơi thanh lọc nhẹ nhàng.",
+        "target_service": "goi-dau-duong-sinh"
+      },
+      {
+        "id": "skin",
+        "icon": "droplet",
+        "pain_label": "Vấn đề thường gặp",
+        "pain_title": "Da bít tắc mụn, thiếu ẩm & kém tươi sáng",
+        "pain_desc": "Khói bụi, dầu thừa và áp lực khiến lỗ chân lông bít tắc, da dễ nổi mụn, xỉn màu hoặc mất đi độ đàn hồi tự nhiên.",
+        "solution_label": "Giải pháp tại Tâm An Spa",
+        "solution_text": "Lộ trình chăm sóc da chuyên sâu 10–12 bước, Detox thanh lọc sâu, cấp ẩm phục hồi và trẻ hóa làn da an toàn.",
+        "target_service": "cham-soc-da"
+      },
+      {
+        "id": "hair-removal",
+        "icon": "feather",
+        "pain_label": "Vấn đề thường gặp",
+        "pain_title": "Tự ti vì lông rậm, thâm sạm & lông mọc ngược",
+        "pain_desc": "Cạo hoặc nhổ thường xuyên khiến vùng da nhạy cảm dễ kích ứng, thâm sạm và lỗ chân lông thô ráp.",
+        "solution_label": "Giải pháp tại Tâm An Spa",
+        "solution_text": "Triệt lông Công nghệ Diode dịu nhẹ, làm sạch gọn gàng, hỗ trợ giảm thâm và mang lại bề mặt da thoáng mịn.",
+        "target_service": "triet-long-diode"
+      }
+    ]
+  },
+  "booking": {
+    "eyebrow": "Đặt lịch giữ chỗ riêng tư",
+    "title": "Đặt lịch & Nhận tư vấn",
+    "title_accent": "liệu trình phù hợp",
+    "lead": "Để lại thông tin ngắn gọn bên dưới — đội ngũ Tâm An Spa sẽ liên hệ xác nhận khung giờ thuận tiện và tư vấn chi tiết liệu trình (gồm chi phí phù hợp theo tình trạng thực tế) trước khi bạn đến trải nghiệm.",
+    "trust_notes": [
+      "Tư vấn rõ ràng quy trình & chi phí trước khi thực hiện",
+      "Chủ động chọn Chi nhánh 1 hoặc Chi nhánh 2 theo lịch của bạn",
+      "Hỗ trợ xác nhận nhanh qua Hotline hoặc Zalo chính thức"
+    ]
+  },
+  "seo": {
+    "title": "Tâm An Spa — Thân Khỏe, Tâm An | Gội đầu dưỡng sinh, Massage & Chăm sóc da Bình Tân",
+    "description": "Tâm An Spa tại P. An Lạc, Q. Bình Tân, TP.HCM: Gội đầu dưỡng sinh thảo dược, massage trị liệu, xông hơi, chăm sóc da chuyên sâu 10–12 bước và triệt lông Công nghệ Diode. Hotline: 070 409 0351.",
+    "canonical_url": "https://minhnntrademkt.github.io/tamanspa/",
+    "site_name": "Tâm An Spa",
+    "locale": "vi_VN",
+    "og_image_alt": "Tâm An Spa — Thân Khỏe, Tâm An | Gội đầu dưỡng sinh, Massage & Chăm sóc da tại P. An Lạc, Q. Bình Tân, TP.HCM"
+  },
+  "navigation": [
+    { "label": "Dịch vụ", "href": "#dich-vu" },
+    { "label": "Quy trình", "href": "#quy-trinh" },
+    { "label": "Chi nhánh", "href": "#chi-nhanh" },
+    { "label": "Hỏi đáp", "href": "#faq" }
+  ]
+}

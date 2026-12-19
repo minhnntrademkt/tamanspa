@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://minhnntrademkt.github.io/tamanspa/sitemap.xml
