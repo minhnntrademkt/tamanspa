@@ -7,7 +7,7 @@
     "short_description": "Gội đầu dưỡng sinh, massage trị liệu, xông hơi thảo dược, chăm sóc da cơ bản & chuyên sâu, triệt lông Công nghệ Diode tại P. An Lạc, Q. Bình Tân, TP.HCM."
   },
   "assets": {
-    "version": "20261219_1126",
+    "version": "20261219_1133",
     "css_tokens": "assets/css/tokens.v1.css",
     "css_main": "assets/css/styles.v1.css",
     "js_main": "assets/js/app.v1.js",
@@ -150,7 +150,7 @@
   "seo": {
     "title": "Tâm An Spa — Thân Khỏe, Tâm An | Gội đầu dưỡng sinh, Massage & Chăm sóc da Bình Tân",
     "description": "Tâm An Spa tại P. An Lạc, Q. Bình Tân, TP.HCM: Gội đầu dưỡng sinh thảo dược, massage trị liệu, xông hơi, chăm sóc da chuyên sâu 10–12 bước và triệt lông Công nghệ Diode. Hotline: 070 409 0351.",
-    "canonical_url": "https://minhnntrademkt.github.io/tamanspa/",
+    "canonical_url": "https://tamanspa.vercel.app/",
     "site_name": "Tâm An Spa",
     "locale": "vi_VN",
     "og_image_alt": "Tâm An Spa — Thân Khỏe, Tâm An | Gội đầu dưỡng sinh, Massage & Chăm sóc da tại P. An Lạc, Q. Bình Tân, TP.HCM"
