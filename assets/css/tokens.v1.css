@@ -50,18 +50,18 @@
   --font-display: 'Lora', Georgia, 'Times New Roman', serif;
   --font-sans: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
 
-  --text-xs: 0.8125rem;
-  --text-sm: 0.9375rem;
-  --text-base: 1rem;
-  --text-lg: 1.125rem;
-  --text-h3: clamp(1.1875rem, 1.5vw, 1.375rem);
-  --text-h2: clamp(1.75rem, 3.2vw, 2.5rem);
-  --text-h1: clamp(2.15rem, 4.4vw, 3.45rem);
+  --text-xs: 0.78125rem;
+  --text-sm: 0.875rem;
+  --text-base: 0.9375rem;
+  --text-lg: 0.9375rem;
+  --text-h3: 1.05rem;
+  --text-h2: 1.4rem;
+  --text-h1: 1.7rem;
 
   /* Layer 3: Layout & Component Metrics */
   --container-max: 1200px;
   --container-pad: clamp(1rem, 4vw, 2rem);
-  --header-h: 76px;
+  --header-h: 64px;
   --radius-sm: 10px;
   --radius-md: 16px;
   --radius-lg: 24px;
@@ -70,4 +70,17 @@
   --ease-calm: cubic-bezier(0.22, 1, 0.36, 1);
   --dur-fast: 180ms;
   --dur-med: 280ms;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --text-xs: 0.8125rem;
+    --text-sm: 0.9375rem;
+    --text-base: 1rem;
+    --text-lg: 1.125rem;
+    --text-h3: clamp(1.1875rem, 1.5vw, 1.375rem);
+    --text-h2: clamp(1.75rem, 3.2vw, 2.5rem);
+    --text-h1: clamp(2.15rem, 4.4vw, 3.45rem);
+    --header-h: 76px;
+  }
 }
