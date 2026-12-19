@@ -7,7 +7,7 @@
     "short_description": "Gội đầu dưỡng sinh, massage trị liệu, xông hơi thảo dược, chăm sóc da cơ bản & chuyên sâu, triệt lông Công nghệ Diode tại P. An Lạc, Q. Bình Tân, TP.HCM."
   },
   "assets": {
-    "version": "20261219_1148",
+    "version": "20261219_1153",
     "css_tokens": "assets/css/tokens.v1.css",
     "css_main": "assets/css/styles.v1.css",
     "js_main": "assets/js/app.v1.js",
@@ -43,7 +43,7 @@
         "name": "Chi nhánh 1 — An Dương Vương",
         "address": "169 An Dương Vương, P. An Lạc, Q. Bình Tân, TP.HCM",
         "short_address": "169 An Dương Vương, P. An Lạc",
-        "map_url": "https://www.google.com/maps/search/?api=1&query=169+An+Duong+Vuong,+An+Lac,+Binh+Tan,+TP.HCM",
+        "map_url": "https://maps.app.goo.gl/fAJo6cqXy8NCddsr5",
         "phone_display": "070 409 0351",
         "phone_tel": "0704090351"
       },
@@ -53,7 +53,7 @@
         "name": "Chi nhánh 2 — Lê Tấn Bê",
         "address": "223/23 Lê Tấn Bê, P. An Lạc, Q. Bình Tân, TP.HCM",
         "short_address": "223/23 Lê Tấn Bê, P. An Lạc",
-        "map_url": "https://www.google.com/maps/search/?api=1&query=223%2F23+Le+Tan+Be,+An+Lac,+Binh+Tan,+TP.HCM",
+        "map_url": "https://maps.app.goo.gl/aXH6wbTYEsPD7j268",
         "phone_display": "070 697 0618",
         "phone_tel": "0706970618"
       }

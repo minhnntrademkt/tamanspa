@@ -233,8 +233,10 @@ def render_hero(site: dict[str, Any]) -> str:
 def render_commitments(site: dict[str, Any]) -> str:
     cards = "\n          ".join(
         f'''<div class="commitment-item">
-            <span class="commitment-icon">{ICONS[c["icon"]]}</span>
-            <h2 class="commitment-title">{esc(c["title"])}</h2>
+            <div class="commitment-head">
+              <span class="commitment-icon">{ICONS[c["icon"]]}</span>
+              <h2 class="commitment-title">{esc(c["title"])}</h2>
+            </div>
             <p class="commitment-desc">{esc(c["description"])}</p>
           </div>'''
         for c in site["commitments"]
@@ -247,9 +249,13 @@ def render_pain_solutions(site: dict[str, Any]) -> str:
     cards = "\n          ".join(
         f'''<article class="pain-card">
             <div>
-              <span class="pain-card__icon">{ICONS[item["icon"]]}</span>
-              <p class="pain-card__label">{esc(item["pain_label"])}</p>
-              <h3 class="pain-card__title">{esc(item["pain_title"])}</h3>
+              <div class="pain-card__head">
+                <span class="pain-card__icon">{ICONS[item["icon"]]}</span>
+                <div>
+                  <p class="pain-card__label">{esc(item["pain_label"])}</p>
+                  <h3 class="pain-card__title">{esc(item["pain_title"])}</h3>
+                </div>
+              </div>
               <p class="pain-card__desc">{esc(item["pain_desc"])}</p>
             </div>
             <div class="pain-card__solution">
@@ -381,8 +387,10 @@ def render_process(process: dict[str, Any]) -> str:
 
     cards = "\n          ".join(
         f'''<article class="process-step-card">
-            <span class="process-step-num">{esc(st["number"])}</span>
-            <h3 class="process-step-title">{esc(st["title"])}</h3>
+            <div class="process-step-head">
+              <span class="process-step-num">{esc(st["number"])}</span>
+              <h3 class="process-step-title">{esc(st["title"])}</h3>
+            </div>
             <p class="process-step-desc">{esc(st["description"])}</p>
           </article>'''
         for st in steps
@@ -403,8 +411,10 @@ def render_branches(site: dict[str, Any]) -> str:
     hours = site["contact"]["hours"]
     cards = "\n          ".join(
         f'''<article class="branch-card">
-            <span class="branch-code">{esc(b["code"])}</span>
-            <h3 class="branch-name">{esc(b["name"])}</h3>
+            <div class="branch-head">
+              <span class="branch-code">{esc(b["code"])}</span>
+              <h3 class="branch-name">{esc(b["name"])}</h3>
+            </div>
             <ul class="branch-meta">
               <li>{ICONS["pin"]}<span>{esc(b["address"])}</span></li>
               <li>{ICONS["phone"]}<span>Hotline: <a href="tel:{esc(b["phone_tel"])}">{esc(b["phone_display"])}</a></span></li>
